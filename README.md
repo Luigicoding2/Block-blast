@@ -1,21 +1,24 @@
 # Neon Block Blast
 
-A highly polished, "juiced-up" clone of the classic Block Blast puzzle game, built entirely from scratch in **C** using the **Raylib** framework.
+A modern, highly polished clone of the Block Blast puzzle game, built entirely from scratch in C using the Raylib framework.
 
-## Features
-- 🧩 **Classic 8x8 Puzzle Logic**: Place shapes, clear full rows and columns, and rack up combos.
-- 🎨 **Cyberpunk Neon Aesthetic**: High-contrast pastel color palette with sleek drop-shadows and inner glows.
-- 💨 **Smooth Physics**: Blocks slide in smoothly and rubber-band back to their origin using Linear Interpolation (Lerp) if placed incorrectly.
-- 👻 **Ghost Holograms**: Translucent highlights show exactly where pieces will snap before you drop them.
-- 💥 **Explosive Particles & Screen Shake**: Clearing lines violently shakes the screen and detonates the blocks into dozens of gravity-affected glowing particles!
-- 🎵 **Synthesized Audio**: Procedurally generated sound effects for satisfying block placements and massive line clears.
-- 🖥️ **Custom UI**: Built with a sleek, borderless/undecorated custom title bar and window dragging logic.
+## Core Features
 
-## How to Build
+- **Classic 8x8 Puzzle Logic**: Place shapes, clear full rows and columns, and build combos.
+- **Cyberpunk Neon Aesthetic**: High-contrast pastel color palette with drop-shadows and inner glows.
+- **Smooth Physics**: Blocks slide in smoothly and rubber-band back to their origin using Linear Interpolation (Lerp) if placed incorrectly.
+- **Ghost Holograms**: Translucent highlights show exactly where pieces will snap before dropping them.
+- **Explosive Particles & Screen Shake**: Clearing lines triggers a screen shake and detonates the blocks into gravity-affected glowing particles.
+- **Procedural Audio**: Embedded sound effects for satisfying block placements and line clears.
+- **Custom UI**: Built with a borderless, undecorated custom title bar and custom window dragging logic.
 
-Requirements:
-- C Compiler (GCC, MSVC, Clang)
-- CMake 3.5+
+## Build Instructions
+
+**Requirements:**
+- A standard C Compiler (GCC, MSVC, Clang)
+- CMake 3.5 or higher
+
+### Steps
 
 1. Clone the repository:
 ```bash
@@ -31,7 +34,4 @@ cmake ..
 cmake --build .
 ```
 
-3. Run the executable in your `build` directory!
-
----
-*Built with pure C and Raylib for maximum performance and fun!*
+3. Run the executable located in your build directory.
